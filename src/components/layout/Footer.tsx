@@ -121,8 +121,8 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/privacy" className="text-sm text-[#D8C9B7] hover:text-white transition-colors">
-                  गोपनीयता नीति
+                <Link href="/privacy-policy" className="text-sm text-[#D8C9B7] hover:text-white transition-colors">
+                  Privacy Policy (गोपनीयता नीति)
                 </Link>
               </li>
             </ul>
@@ -181,7 +181,7 @@ export function Footer() {
             </p>
             <span className="hidden sm:inline text-white/20" aria-hidden="true">&bull;</span>
             <Link
-              href="/privacy"
+              href="/privacy-policy"
               className="text-xs text-[#686469] hover:text-[#D8C9B7] transition-colors underline underline-offset-2"
             >
               Privacy Policy (गोपनीयता नीति)
