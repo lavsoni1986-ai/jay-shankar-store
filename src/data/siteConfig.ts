@@ -12,7 +12,7 @@ export const siteConfig = {
     "Jay Shankar Readymade Store — Shahdol, MP का अग्रणी थोक रेडीमेड और होजरी व्यापार। Hosiery, Kolkata Readymade, Rainwear, Umbrella, Newar, Tripal, Panni, Jhola और अनेक उत्पादों में थोक व्यापार।",
   descriptionEnglish:
     "Jay Shankar Readymade Store is a leading wholesale readymade and hosiery business in Shahdol, Madhya Pradesh. We deal in Hosiery, Kolkata Readymade, Rainwear, Umbrellas, and much more.",
-  url: "https://jayshankarstore.com", // Update when domain is finalized
+  url: "https://jay-shankar-store.vercel.app",
   address: {
     street: "Itwani Mohalli, Behind Aganwadi, Ward No. 10",
     city: "Shahdol",
